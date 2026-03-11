@@ -1,0 +1,76 @@
+{
+  "name": "SHMA SA",
+  "legalName": "ΣΗΜΑ Α.Β.Ε.Ε.",
+  "domain": "shma.gr",
+  "founded": 1991,
+  "industry": "Traffic Signs & Road Safety Equipment",
+  "locale": "el-GR",
+
+  "colors": {
+    "primary": "#003B73",
+    "secondary": "#E87722",
+    "accent": "#FFD100",
+    "dark": "#1A1A2E",
+    "mid": "#6B7280",
+    "light": "#F3F4F6",
+    "white": "#FFFFFF",
+    "success": "#059669",
+    "error": "#DC2626",
+    "info": "#2563EB"
+  },
+
+  "typography": {
+    "fontDisplay": "Inter",
+    "fontBody": "Inter",
+    "fontMono": "JetBrains Mono",
+    "scale": "1.250",
+    "baseSize": "16px",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+
+  "spacing": {
+    "base": "4px",
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px",
+    "3xl": "64px",
+    "4xl": "96px"
+  },
+
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "full": "9999px"
+  },
+
+  "shadows": {
+    "sm": "0 1px 2px rgba(0,0,0,0.05)",
+    "md": "0 4px 6px rgba(0,0,0,0.07)",
+    "lg": "0 10px 15px rgba(0,0,0,0.10)",
+    "xl": "0 20px 25px rgba(0,0,0,0.12)"
+  },
+
+  "contact": {
+    "phone": "+30 210 48 31 996",
+    "fax": "+30 210 48 31 733",
+    "email": "sales@shma.gr",
+    "address": "Lefkados 15 & Levidiou 2, Moschato, Athens 183 46, Greece",
+    "website": "https://www.shma.gr"
+  },
+
+  "social": {
+    "facebook": "https://facebook.com/sima.abee",
+    "linkedin": "https://linkedin.com/company/sima-sa-traffic-signs-&-road-equipment",
+    "youtube": "https://youtube.com/channel/UCn6ufsF2bVh4XAwX-hgEWmg",
+    "instagram": "https://instagram.com/shma_sa"
+  }
+}
